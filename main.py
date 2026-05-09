@@ -6,7 +6,7 @@ import database_models
 from sqlalchemy.orm import Session 
 import os
 from groq import Groq
-client = Groq(api_key=os.getenv("GROQ_API_KEY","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"))
+client = Groq(api_key=os.getenv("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"))
 
 app = FastAPI()
 app.add_middleware(CORSMiddleware,allow_origins=["http://localhost:3000"],
